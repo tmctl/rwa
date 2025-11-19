@@ -17,12 +17,6 @@
     "ts-jest": "^29.1.1"
   },
   "scripts": {
-    "build": "node ./build.mjs",
-    "demo": "npm run build && node dist/index.js",
-    "demo:token": "npm run build && node dist/tokenInfo.js",
-    "demo:wrappers": "npm run build && node dist/ercWrappersDemo.js",
-    "demo:contractType": "npm run build && node dist/contractType.js",
-    "test": "jest --coverage",
-    "lint": "eslint . --ext .ts"
+    "build": "node ./build.mjs"
   }
 }
