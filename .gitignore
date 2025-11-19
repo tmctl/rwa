@@ -1,0 +1,7 @@
+*.sw[a-z]
+node_modules
+.mesh
+dist
+.coverage
+coverage
+.env
